@@ -6,7 +6,7 @@ TimeshiftCockpit (TSC) lets you pause live TV, go back and watch again what you 
 - **Permanent timeshift**: the channel you watch (and up to two fixed channels) is timeshifted all the time, so you can go back from the moment you zapped there.
 - **Record from the timeshift**: keep any event of the timeshift as a normal recording.
 
-![Timeshifts overview](pic1.jpg)
+![Screenshot](pic1.jpg)
 
 ## Contents
 
@@ -77,9 +77,15 @@ Press **PAUSE** on live TV to enter the timeshift player. If the timeshift can't
 
 If you press POWER while a timeshift recording is still running, the recording is finished in standby.
 
-![Settings](pic2.jpg)
+![Screenshot](pic2.jpg)
+
+![Screenshot](pic3.jpg)
+
+![Screenshot](pic4.jpg)
 
 ## Recording from the timeshift
+
+![Screenshot](pic5.jpg)
 
 You can keep any event that is in the timeshift, also when it has been broadcast hours ago:
 
@@ -91,6 +97,8 @@ You can keep any event that is in the timeshift, also when it has been broadcast
 - The recording is saved as a normal recording file, with description, cover and the event data. It is saved in the timeshift location, under the date, channel and title of the event, and it is **not** deleted with the timeshift.
 - While a recording is in progress, the timeshift of that channel is kept, even if you zap away.
 - Press **YELLOW** in the player to see the running and finished timeshift recordings and to manage them.
+
+![Screenshot](pic6.jpg)
 
 ## Active timeshifts
 
