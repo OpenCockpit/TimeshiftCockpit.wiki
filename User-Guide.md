@@ -77,10 +77,13 @@ Press **PAUSE** on live TV to enter the timeshift player. If the timeshift can't
 
 If you press POWER while a timeshift recording is still running, the recording is finished in standby.
 
+Timeshifts Overview
 ![Screenshot](pic2.jpg)
 
+Timeshift Infobar
 ![Screenshot](pic3.jpg)
 
+Selection of an event for viewing
 ![Screenshot](pic4.jpg)
 
 ## Recording from the timeshift
